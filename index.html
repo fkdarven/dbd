@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBD Pixel Chase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Dead by Daylight - Pixel Chase</h1>
+        <div class="instructions">
+            <p>Use WASD ou as feclas para mover o sobrevivente</p>
+            <p>Não deixe o killer te pegar!</p>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div class="stats">
+            <p>Tempo sobrevivendo: <span id="timer">0</span>s</p>
+        </div>
+    </div>
+
+    <!-- Game Over Modal -->
+    <div id="gameOverModal" class="modal">
+        <div class="modal-content">
+            <h2>MORTO</h2>
+            <p>Porra Duque, ja foi pego?</p>
+            <p>Tempo sobrevivido: <span id="finalTime">0</span>s</p>
+            <button id="restartBtn">Tente De Novo</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
